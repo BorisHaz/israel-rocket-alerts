@@ -1,22 +1,38 @@
 {
-  "updated_at": "2026-11-30T09:52:48.033597+00:00",
-  "israel_time": "30/11/2026 11:52:49",
+  "updated_at": "2026-11-30T23:03:33.587317+00:00",
+  "israel_time": "01/12/2026 01:03:34",
   "beer_sheva_status": "clear",
   "prediction": {
     "risk_level": "low",
-    "quiet_confidence": 83,
+    "quiet_confidence": 88,
     "last_bs_alert": "08/06/2026 07:18 (IL)",
     "mins_since_last": null,
     "bs_alerts_24h": 0,
     "bs_alerts_3h": 0,
     "factors": {
       "recency_score": 90,
-      "tod_score": 50,
+      "tod_score": 85,
       "volume_score": 90,
       "burst_score": 85
     }
   },
   "recent_alerts": [
+    {
+      "time_il": "30/11 18:24",
+      "cities": [
+        "תקוע ד' וה'"
+      ],
+      "beer_sheva": false,
+      "negev": false
+    },
+    {
+      "time_il": "30/11 18:23",
+      "cities": [
+        "תקוע"
+      ],
+      "beer_sheva": false,
+      "negev": false
+    },
     {
       "time_il": "23/11 08:34",
       "cities": [
@@ -167,30 +183,35 @@
       ],
       "beer_sheva": false,
       "negev": false
-    },
-    {
-      "time_il": "10/09 00:24",
-      "cities": [
-        "ע'ג'ר"
-      ],
-      "beer_sheva": false,
-      "negev": false
-    },
-    {
-      "time_il": "02/09 04:26",
-      "cities": [
-        "דפנה",
-        "הגושרים"
-      ],
-      "beer_sheva": false,
-      "negev": false
     }
   ],
   "daily_stats": {
-    "alerts_today": 0,
+    "alerts_today": 2,
     "bs_today": 0
   },
   "alert_history": [
+    {
+      "id": "tza_7677_1796052273",
+      "unix_time": 1796052273,
+      "cities": [
+        "תקוע ד' וה'"
+      ],
+      "beer_sheva": false,
+      "negev": false,
+      "threat": 2,
+      "is_drill": false
+    },
+    {
+      "id": "tza_7677_1796052185",
+      "unix_time": 1796052185,
+      "cities": [
+        "תקוע"
+      ],
+      "beer_sheva": false,
+      "negev": false,
+      "threat": 2,
+      "is_drill": false
+    },
     {
       "id": "tza_7676_1795412074",
       "unix_time": 1795412074,
@@ -4616,29 +4637,6 @@
       "beer_sheva": false,
       "negev": false,
       "threat": 5,
-      "is_drill": false
-    },
-    {
-      "id": "tza_7564_1780347256",
-      "unix_time": 1780347256,
-      "cities": [
-        "חניתה",
-        "שלומי"
-      ],
-      "beer_sheva": false,
-      "negev": false,
-      "threat": 5,
-      "is_drill": false
-    },
-    {
-      "id": "tza_7563_1780346253",
-      "unix_time": 1780346253,
-      "cities": [
-        "מטולה"
-      ],
-      "beer_sheva": false,
-      "negev": false,
-      "threat": 0,
       "is_drill": false
     }
   ]
