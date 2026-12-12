@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-11T17:04:51.940715+00:00",
-  "israel_time": "11/12/2026 19:04:52",
+  "updated_at": "2026-12-12T08:42:17.547758+00:00",
+  "israel_time": "12/12/2026 10:42:18",
   "beer_sheva_status": "clear",
   "prediction": {
     "risk_level": "low",
-    "quiet_confidence": 81,
+    "quiet_confidence": 83,
     "last_bs_alert": "08/06/2026 07:18 (IL)",
     "mins_since_last": null,
     "bs_alerts_24h": 0,
     "bs_alerts_3h": 0,
     "factors": {
       "recency_score": 90,
-      "tod_score": 40,
+      "tod_score": 50,
       "volume_score": 90,
       "burst_score": 85
     }
